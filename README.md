@@ -66,7 +66,7 @@ Mars Revenants was developed collaboratively by three team members.
 
 ## Download and Play
 
-[Play or download Mars Revenants on itch.io](https://javier-sainz-pardo.itch.io/mars-revenants)
+[Download Mars Revenants on itch.io](https://javier-sainz-pardo.itch.io/mars-revenants)
 
 ## Credits
 
